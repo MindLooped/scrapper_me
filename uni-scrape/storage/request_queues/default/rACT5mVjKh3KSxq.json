@@ -1,0 +1,9 @@
+{
+	"id": "rACT5mVjKh3KSxq",
+	"json": "{\"id\":\"rACT5mVjKh3KSxq\",\"url\":\"https://www.ubishops.ca/academic-programs/faculty-of-natural-sciences-and-mathematics/physics-astronomy/msc/\",\"loadedUrl\":\"https://www.ubishops.ca/academic-programs/faculty-of-natural-sciences-and-mathematics/physics-astronomy/msc/\",\"uniqueKey\":\"https://www.ubishops.ca/academic-programs/faculty-of-natural-sciences-and-mathematics/physics-astronomy/msc\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-06-25T19:06:23.426Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.ubishops.ca/academic-programs/faculty-of-natural-sciences-and-mathematics/physics-astronomy/msc",
+	"url": "https://www.ubishops.ca/academic-programs/faculty-of-natural-sciences-and-mathematics/physics-astronomy/msc/"
+}

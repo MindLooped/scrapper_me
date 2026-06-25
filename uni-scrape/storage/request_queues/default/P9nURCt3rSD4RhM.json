@@ -1,0 +1,9 @@
+{
+	"id": "P9nURCt3rSD4RhM",
+	"json": "{\"id\":\"P9nURCt3rSD4RhM\",\"url\":\"https://www.ubishops.ca/\",\"loadedUrl\":\"https://www.ubishops.ca/\",\"uniqueKey\":\"https://www.ubishops.ca\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-06-25T19:05:41.123Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.ubishops.ca",
+	"url": "https://www.ubishops.ca/"
+}

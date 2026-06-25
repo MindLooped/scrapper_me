@@ -1,0 +1,9 @@
+{
+	"id": "EfylH0IV51ScnwG",
+	"json": "{\"id\":\"EfylH0IV51ScnwG\",\"url\":\"https://www.ubishops.ca/academic-programs/school-of-education/graduate-courses-programs/\",\"loadedUrl\":\"https://www.ubishops.ca/academic-programs/school-of-education/graduate-courses-programs/\",\"uniqueKey\":\"https://www.ubishops.ca/academic-programs/school-of-education/graduate-courses-programs\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-06-25T19:06:06.278Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.ubishops.ca/academic-programs/school-of-education/graduate-courses-programs",
+	"url": "https://www.ubishops.ca/academic-programs/school-of-education/graduate-courses-programs/"
+}

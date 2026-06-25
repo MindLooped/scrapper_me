@@ -1,0 +1,5 @@
+node_modules/
+dist/
+output/*.xlsx
+output/*.xls
+.env

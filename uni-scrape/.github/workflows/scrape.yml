@@ -1,0 +1,35 @@
+name: UniScrape
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'University URL to scrape'
+        required: true
+        type: string
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Install Playwright browsers
+        run: npx playwright install chromium --with-deps
+
+      - name: Run scraper
+        run: npx tsx src/index.ts --url "${{ github.event.inputs.url }}"
+
+      - name: Upload xlsx artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: scraped-courses
+          path: output/*.xlsx

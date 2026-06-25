@@ -1,0 +1,9 @@
+{
+	"id": "dBJ9tDVYn9xg6wj",
+	"json": "{\"id\":\"dBJ9tDVYn9xg6wj\",\"url\":\"https://www.ubishops.ca/academic-programs/graduate-studies/\",\"loadedUrl\":\"https://www.ubishops.ca/academic-programs/graduate-studies/\",\"uniqueKey\":\"https://www.ubishops.ca/academic-programs/graduate-studies\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-06-25T19:05:47.763Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.ubishops.ca/academic-programs/graduate-studies",
+	"url": "https://www.ubishops.ca/academic-programs/graduate-studies/"
+}

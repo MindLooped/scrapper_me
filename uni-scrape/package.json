@@ -1,0 +1,24 @@
+{
+  "name": "uni-scrape",
+  "version": "1.0.0",
+  "description": "Universal university course scraper agent",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^26.0.1",
+    "cheerio": "^1.2.0",
+    "crawlee": "^3.17.0",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.61.1",
+    "tldts": "^7.4.4",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

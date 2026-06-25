@@ -1,0 +1,9 @@
+{
+	"id": "HNSoICcFOaGGGrQ",
+	"json": "{\"id\":\"HNSoICcFOaGGGrQ\",\"url\":\"https://www.ubishops.ca/living-on-campus/campus-living-and-dining-fees/\",\"loadedUrl\":\"https://www.ubishops.ca/living-on-campus/campus-living-and-dining-fees/\",\"uniqueKey\":\"https://www.ubishops.ca/living-on-campus/campus-living-and-dining-fees\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-06-25T19:05:53.965Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.ubishops.ca/living-on-campus/campus-living-and-dining-fees",
+	"url": "https://www.ubishops.ca/living-on-campus/campus-living-and-dining-fees/"
+}

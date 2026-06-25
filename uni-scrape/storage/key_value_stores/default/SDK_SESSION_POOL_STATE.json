@@ -1,0 +1,903 @@
+{
+  "usableSessionsCount": 22,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_TlsacHNyVO",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:26.510Z",
+      "createdAt": "2026-06-25T19:05:26.510Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_V4MCrPtQ8h",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E152A65FCA516182C5BCD30C3BC",
+            "expires": "2027-06-25T19:05:29.250Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:34.913Z",
+            "lastAccessed": "2026-06-25T19:05:34.913Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:NXhXUjFCQ2tLMkZ3d3pQdG15NGE2c2RKV1lva29VZmc,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:05:33.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:34.914Z",
+            "lastAccessed": "2026-06-25T19:05:34.914Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:26.512Z",
+      "createdAt": "2026-06-25T19:05:26.512Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_qyQ2gWn0DR",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:41.484Z",
+      "createdAt": "2026-06-25T19:05:41.484Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_vIX8hbO6VH",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E15E1B4F3DCEE329AF131AF91D9",
+            "expires": "2027-06-25T19:05:43.902Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:47.224Z",
+            "lastAccessed": "2026-06-25T19:05:47.224Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:dTYwYlZQbjRZSU9zRnM4VEVLczJmRHpKaW1xcUxLcmU,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:05:46.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:47.224Z",
+            "lastAccessed": "2026-06-25T19:05:47.224Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:41.484Z",
+      "createdAt": "2026-06-25T19:05:41.484Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_3zs0fIJS0T",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:48.029Z",
+      "createdAt": "2026-06-25T19:05:48.029Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_qhh1oX8CPc",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E15BB67D32A8EDAF8956E8FA370",
+            "expires": "2027-06-25T19:05:50.310Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "wp-wpml_current_language",
+            "value": "en",
+            "expires": "2026-06-25T19:55:52.977Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:N2gzUmVKeGk4RHNLRXZDSTlxOTFYVmtkTVJYaGFNZmI,consent:,action:,necessary:,functional:,analytics:,performance:,advertisement:,other:",
+            "expires": "2027-06-25T19:05:52.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.2.1898403692.1782414353",
+            "expires": "2027-07-30T19:05:52.862Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "_gid",
+            "value": "GA1.2.1479187528.1782414353",
+            "expires": "2026-06-26T19:05:52.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "_gat_gtag_UA_26288480_1",
+            "value": "1",
+            "expires": "2026-06-25T19:06:52.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "_hjSessionUser_6699829",
+            "value": "eyJpZCI6ImVlMmU5OTZiLWJmZTgtNTRhYy1iNTdiLWUzYzNjZTAwNjkzZCIsImNyZWF0ZWQiOjE3ODI0MTQzNTI5NzAsImV4aXN0aW5nIjpmYWxzZX0=",
+            "expires": "2027-06-25T19:05:52.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          },
+          {
+            "key": "_hjSession_6699829",
+            "value": "eyJpZCI6IjkzMjYxOTk0LWRkMjAtNGU5MC1hMjdmLTcyZDNkYWY4OTg1OSIsImMiOjE3ODI0MTQzNTI5NzAsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+            "expires": "2026-06-25T19:35:52.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:52.978Z",
+            "lastAccessed": "2026-06-25T19:05:52.978Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:48.029Z",
+      "createdAt": "2026-06-25T19:05:48.029Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_sOa6SvtQyc",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:54.126Z",
+      "createdAt": "2026-06-25T19:05:54.126Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_oGHNobOfRY",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E1580208F612C57FECFD6B8DBAD",
+            "expires": "2027-06-25T19:05:56.403Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          },
+          {
+            "key": "wp-wpml_current_language",
+            "value": "en",
+            "expires": "2026-06-25T19:55:58.651Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:WlYxTVRwZ2E5TFBTR1dkZXFDRGdWeEtBUUFJVjJ0QU4,consent:,action:,necessary:,functional:,analytics:,performance:,advertisement:,other:",
+            "expires": "2027-06-25T19:05:58.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.2.1919095355.1782414358",
+            "expires": "2027-07-30T19:05:58.405Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          },
+          {
+            "key": "_gid",
+            "value": "GA1.2.1251048080.1782414358",
+            "expires": "2026-06-26T19:05:58.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          },
+          {
+            "key": "_gat_gtag_UA_26288480_1",
+            "value": "1",
+            "expires": "2026-06-25T19:06:58.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:05:58.651Z",
+            "lastAccessed": "2026-06-25T19:05:58.651Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:54.126Z",
+      "createdAt": "2026-06-25T19:05:54.126Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_TMm4XIZGO9",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:59.761Z",
+      "createdAt": "2026-06-25T19:05:59.761Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_Iq0ziUSEwP",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E1588BC188D03F50FF226D438A1",
+            "expires": "2027-06-25T19:06:01.149Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:05.321Z",
+            "lastAccessed": "2026-06-25T19:06:05.321Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:RzhCODI1SjBwYWNvaUdscFZua0ZLaXpvaUFCYkxrQjU,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:06:04.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:05.321Z",
+            "lastAccessed": "2026-06-25T19:06:05.321Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:55:59.762Z",
+      "createdAt": "2026-06-25T19:05:59.762Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_JZ03GMNNlf",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:08.701Z",
+      "createdAt": "2026-06-25T19:06:08.701Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_BoZnQSVvCP",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E154BD0C901B0ADBAB7CF712436",
+            "expires": "2027-06-25T19:06:10.060Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:14.494Z",
+            "lastAccessed": "2026-06-25T19:06:14.494Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:REZ5RjRMSDJjZnVaYXdJelN5QUZDQ0k1SVowUTdybk0,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:06:14.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:14.494Z",
+            "lastAccessed": "2026-06-25T19:06:14.494Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:08.701Z",
+      "createdAt": "2026-06-25T19:06:08.701Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_izW0rjbqGC",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:17.571Z",
+      "createdAt": "2026-06-25T19:06:17.571Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_xgsSZZpZap",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E15F214A2232D48250D72859367",
+            "expires": "2027-06-25T19:06:19.889Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:22.640Z",
+            "lastAccessed": "2026-06-25T19:06:22.640Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:bFN6dzA4a2E2OTRzaXlYeEduaUtPdXYwdHBSR2xhS00,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:06:22.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:22.641Z",
+            "lastAccessed": "2026-06-25T19:06:22.641Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:17.572Z",
+      "createdAt": "2026-06-25T19:06:17.572Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_uXpdbKKjNZ",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:25.507Z",
+      "createdAt": "2026-06-25T19:06:25.507Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_i3H3FQBIQw",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E1550E3F7BE0BF78C270358A1BB",
+            "expires": "2027-06-25T19:06:27.807Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "wp-wpml_current_language",
+            "value": "en",
+            "expires": "2026-06-25T19:56:30.267Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:R2hsOUVGV0FwdUlQRUw5STFmNjZkUUNkT01GUkJXREY,consent:,action:,necessary:,functional:,analytics:,performance:,advertisement:,other:",
+            "expires": "2027-06-25T19:06:29.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.2.150994963.1782414390",
+            "expires": "2027-07-30T19:06:30.020Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "_gid",
+            "value": "GA1.2.2006272941.1782414390",
+            "expires": "2026-06-26T19:06:30.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "_gat_gtag_UA_26288480_1",
+            "value": "1",
+            "expires": "2026-06-25T19:07:30.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "_hjSessionUser_6699829",
+            "value": "eyJpZCI6IjBkZTY2ZTBhLTQwNGQtNThmYy04MjNhLTg2YTk1MGYyYTgyNiIsImNyZWF0ZWQiOjE3ODI0MTQzOTAxNzksImV4aXN0aW5nIjpmYWxzZX0=",
+            "expires": "2027-06-25T19:06:30.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          },
+          {
+            "key": "_hjSession_6699829",
+            "value": "eyJpZCI6IjM0ZTNjMDliLTdlZDAtNGM2Ny05Mzg4LTQyNWZiMWQ2MzQ0MSIsImMiOjE3ODI0MTQzOTAxNzksInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+            "expires": "2026-06-25T19:36:30.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:30.267Z",
+            "lastAccessed": "2026-06-25T19:06:30.267Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:25.507Z",
+      "createdAt": "2026-06-25T19:06:25.507Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_JIhjviXQgG",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:34.798Z",
+      "createdAt": "2026-06-25T19:06:34.798Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_vBflHKMf60",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E1570236871A079FF439F3D4EF6",
+            "expires": "2027-06-25T19:06:36.110Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          },
+          {
+            "key": "wp-wpml_current_language",
+            "value": "en",
+            "expires": "2026-06-25T19:56:39.635Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:Unp4WU1ZcWJ6ZFFNdTNJYVRnTFczSDc4aE5SVGdLb0c,consent:,action:,necessary:,functional:,analytics:,performance:,advertisement:,other:",
+            "expires": "2027-06-25T19:06:39.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          },
+          {
+            "key": "_ga",
+            "value": "GA1.2.1140099539.1782414399",
+            "expires": "2027-07-30T19:06:39.387Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          },
+          {
+            "key": "_gid",
+            "value": "GA1.2.1853237219.1782414399",
+            "expires": "2026-06-26T19:06:39.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          },
+          {
+            "key": "_gat_gtag_UA_26288480_1",
+            "value": "1",
+            "expires": "2026-06-25T19:07:39.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:39.635Z",
+            "lastAccessed": "2026-06-25T19:06:39.635Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:34.798Z",
+      "createdAt": "2026-06-25T19:06:34.798Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_8JOKojX8Rh",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:43.152Z",
+      "createdAt": "2026-06-25T19:06:43.152Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_PyChDoDz1t",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E15ACC023071FE8DE3B6C02AFD0",
+            "expires": "2027-06-25T19:06:45.506Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:49.313Z",
+            "lastAccessed": "2026-06-25T19:06:49.313Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:a0V6R1RGNHNWYk44TFVJMjdzYnZFOGtGbUZZUVd0TmM,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:06:48.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:49.313Z",
+            "lastAccessed": "2026-06-25T19:06:49.313Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:43.152Z",
+      "createdAt": "2026-06-25T19:06:43.152Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_MEAKtE2WIg",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": []
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:52.428Z",
+      "createdAt": "2026-06-25T19:06:52.428Z",
+      "usageCount": 0,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    },
+    {
+      "id": "session_xin9QEhnfp",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "cookiesession1",
+            "value": "678A3E15462E6CFD50610FCC9C48CF5C",
+            "expires": "2027-06-25T19:06:54.737Z",
+            "domain": "www.ubishops.ca",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": true,
+            "creation": "2026-06-25T19:06:58.654Z",
+            "lastAccessed": "2026-06-25T19:06:58.654Z"
+          },
+          {
+            "key": "cookieyes-consent",
+            "value": "consentid:YndjWU82ejFyV2FwMUtQOWQ5b1diWkhEZzZ5eTNxY3A,consent:no,action:,necessary:yes,functional:no,analytics:no,performance:no,advertisement:no,other:no",
+            "expires": "2027-06-25T19:06:57.000Z",
+            "domain": "ubishops.ca",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-06-25T19:06:58.655Z",
+            "lastAccessed": "2026-06-25T19:06:58.655Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-06-25T19:56:52.428Z",
+      "createdAt": "2026-06-25T19:06:52.428Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}
